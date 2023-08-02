@@ -13,3 +13,5 @@ VII  Port binding - Quarkus @RequestScope abre e finaliza as sessões por requis
     https://www.youtube.com/watch?v=MZetkcs2xIo
     https://www.youtube.com/watch?v=B-7e-ZpIWAs
     https://cursos.alura.com.br/o-que-e-json-web-token-jwt--c203
+
+X Dev/prod parity - Teste local do projeto utilizando a imagem base que vai para produção
