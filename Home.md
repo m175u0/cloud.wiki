@@ -10,3 +10,6 @@ III - Inversão de dependência - Troca da base de dados no arquivo de configura
 VI Processes - Não guarda dados de sessão no lado do servidor -> utilizar serviços de apoio para esse propósito - Problema manter sessão do usuário JWT
 
 VII  Port binding - Quarkus @RequestScope abre e finaliza as sessões por requisição
+    https://www.youtube.com/watch?v=MZetkcs2xIo
+    https://www.youtube.com/watch?v=B-7e-ZpIWAs
+    https://cursos.alura.com.br/o-que-e-json-web-token-jwt--c203
