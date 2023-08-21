@@ -1,6 +1,6 @@
 Welcome to the cloud wiki!
 
-- Twelve Factors App
+## Twelve Factors App
 
 https://www.infoq.com/articles/obscuring-complexity/
 
@@ -15,3 +15,8 @@ VII  Port binding - Quarkus @RequestScope abre e finaliza as sessões por requis
     https://cursos.alura.com.br/o-que-e-json-web-token-jwt--c203
 
 X Dev/prod parity - Teste local do projeto utilizando a imagem base que vai para produção
+
+
+## Quarkus 2 - MicroProfile 4 - Compliant implementation
+
+https://microprofile.io/compatible/4-1/#
