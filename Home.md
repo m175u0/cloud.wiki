@@ -20,3 +20,7 @@ X Dev/prod parity - Teste local do projeto utilizando a imagem base que vai para
 ## Quarkus 2 - MicroProfile 4 - Compliant implementation
 
 https://microprofile.io/compatible/4-1/#
+
+## Panache
+
+https://stackoverflow.com/questions/71464879/why-the-class-attributes-in-the-quarku-panache-example-are-public-instead-of-pri
