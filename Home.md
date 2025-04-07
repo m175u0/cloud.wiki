@@ -28,3 +28,7 @@ https://stackoverflow.com/questions/71464879/why-the-class-attributes-in-the-qua
 ## Testing
 
 https://www.infoq.com/articles/testing-quarkus-reactive/
+
+## REST
+
+https://dev.to/yanev/building-robust-rest-clients-with-quarkus-a-comprehensive-guide-51h8
